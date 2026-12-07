@@ -1,9 +1,5 @@
-https://github.com/Ayman-AB/github-final-project/blob/main/README.md
-
-https://github.com/Ayman-AB/github-final-project/blob/main/LICENSE
-
-https://github.com/Ayman-AB/github-final-project/blob/main/CODE_OF_CONDUCT.md
-
-https://github.com/Ayman-AB/github-final-project/blob/main/CONTRIBUTING.md
-
-https://github.com/Ayman-AB/github-final-project/blob/main/simple-interest.sh
+README URL: https://github.com/Ayman-AB/github-final-project/blob/main/README.md
+LICENSE URL: https://github.com/Ayman-AB/github-final-project/blob/main/LICENSE
+CODE_OF_CONDUCT URL: https://github.com/Ayman-AB/github-final-project/blob/main/CODE_OF_CONDUCT.md
+CONTRIBUTING URL: https://github.com/Ayman-AB/github-final-project/blob/main/CONTRIBUTING.md
+simple-interest.sh URL: https://github.com/Ayman-AB/github-final-project/blob/main/simple-interest.sh
